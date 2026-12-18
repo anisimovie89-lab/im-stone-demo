@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow" data-publish>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ГранитПроф - натуральный гранит оптом и в розницу | Плита, ступени, брусчатка</title>
+<meta name="description" content="Поставщик природного камня с 2009 года. Гранитная плита, ступени, брусчатка и бордюры со склада в Москве. Работаем по ГОСТ, доставка по всей России.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#101214;
+  --stone:#17191d;
+  --stone-2:#1e2126;
+  --line:rgba(238,230,214,.14);
+  --cream:#EDE6D6;
+  --cream-dim:rgba(237,230,214,.62);
+  --brass:#C9A45C;
+  --brass-deep:#9C7A3B;
+  --disp:'Prata',serif;
+  --body:'Manrope',sans-serif;
+  --mono:'JetBrains Mono',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--body);
+  background:var(--ink);
+  color:var(--cream);
+  line-height:1.6;
+  overflow-x:hidden;
+}
+body::after{
+  content:"";
+  position:fixed;inset:0;
+  pointer-events:none;
+  z-index:999;
+  opacity:.06;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+::selection{background:var(--brass);color:var(--ink)}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+section{scroll-margin-top:76px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+
+/* ---------- header ---------- */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  transition:background .35s,backdrop-filter .35s,border-color .35s;
+  border-bottom:1px solid transparent;
+}
+header.scrolled{
+  background:rgba(16,18,20,.82);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  border-bottom-color:var(--line);
+}
+.header-in{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:24px;height:72px;
+}
+.logo{display:flex;align-items:baseline;gap:10px;font-family:var(--disp);font-size:22px;letter-spacing:.02em}
+.logo em{font-style:normal;color:var(--brass)}
+.logo span{font-family:var(--mono);font-size:9px;letter-spacing:.34em;text-transform:uppercase;color:var(--cream-dim)}
+nav.desktop{display:flex;gap:30px}
+nav.desktop a{
+  font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--cream-dim);transition:color .25s;position:relative;
+}
+nav.desktop a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:1px;background:var(--brass);transition:width .3s}
+nav.desktop a:hover{color:var(--cream)}
+nav.desktop a:hover::after{width:100%}
+.header-phone{
+  font-family:var(--mono);font-size:13px;letter-spacing:.08em;color:var(--cream);
+  border:1px solid var(--line);padding:10px 18px;border-radius:100px;transition:.25s;
+  white-space:nowrap;
+}
+.header-phone:hover{border-color:var(--brass);color:var(--brass)}
+
+/* мобильная полоса чипов */
+nav.mobile{
+  display:none;gap:8px;overflow-x:auto;padding:10px 0 2px;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none;
+}
+nav.mobile::-webkit-scrollbar{display:none}
+nav.mobile a{
+  flex:0 0 auto;font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--cream-dim);border:1px solid var(--line);border-radius:100px;padding:8px 14px;
+}
+
+/* ---------- hero ---------- */
+.hero{
+  min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;
+  position:relative;padding:150px 0 64px;overflow:hidden;
+}
+.hero-bg{position:absolute;inset:0;z-index:-2}
+.hero-bg::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(1100px 600px at 78% 8%,rgba(201,164,92,.13),transparent 60%),
+    radial-gradient(800px 700px at 8% 90%,rgba(60,70,84,.35),transparent 60%),
+    linear-gradient(180deg,#14161a 0%,#101214 100%);
+}
+/* гранитные плиты - абстрактная композиция */
+.slab{position:absolute;border-radius:6px;opacity:.9;
+  background:
+    linear-gradient(135deg,rgba(255,255,255,.09),rgba(255,255,255,0) 40%),
+    linear-gradient(160deg,#2a2e35 0%,#1a1d22 55%,#22262d 100%);
+  box-shadow:0 40px 80px rgba(0,0,0,.5),inset 0 0 0 1px rgba(238,230,214,.07);
+}
+.slab::after{content:"";position:absolute;inset:0;border-radius:6px;opacity:.35;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='4'/%3E%3CfeColorMatrix values='0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0 0.55 0 0 0 0.9 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)'/%3E%3C/svg%3E");
+}
+.slab-1{width:340px;height:520px;right:9%;top:12%;transform:rotate(4deg)}
+.slab-2{width:240px;height:360px;right:19%;top:46%;transform:rotate(-6deg);
+  background:linear-gradient(135deg,rgba(255,255,255,.07),transparent 40%),linear-gradient(160deg,#33302a 0%,#201e1a 60%,#2a2822 100%)}
+.slab-3{width:170px;height:260px;right:4%;bottom:8%;transform:rotate(9deg)}
+.hero-grid-lines{position:absolute;inset:0;z-index:-1;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px);
+  background-size:100% 25vh;opacity:.25;
+}
+.hero .wrap{position:relative}
+.tag{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:var(--mono);font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--brass);
+  border:1px solid rgba(201,164,92,.35);border-radius:100px;padding:9px 18px;margin-bottom:34px;
+}
+.tag i{width:6px;height:6px;border-radius:50%;background:var(--brass);display:inline-block;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+h1{
+  font-family:var(--disp);font-weight:400;
+  font-size:clamp(40px,6.4vw,86px);line-height:1.04;letter-spacing:.005em;
+  max-width:14ch;margin-bottom:28px;
+}
+h1 .thin{color:var(--cream-dim)}
+h1 .brass{color:var(--brass)}
+.hero-sub{max-width:520px;color:var(--cream-dim);font-size:17px;margin-bottom:40px}
+.hero-cta{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.btn{
+  display:inline-flex;align-items:center;gap:12px;
+  font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+  padding:18px 32px;border-radius:100px;transition:.3s;cursor:pointer;border:0;
+}
+.btn-brass{background:var(--brass);color:#17130a;font-weight:700}
+.btn-brass:hover{background:#dbb96f;transform:translateY(-2px)}
+.btn-ghost{border:1px solid var(--line);color:var(--cream);background:transparent}
+.btn-ghost:hover{border-color:var(--brass);color:var(--brass)}
+.hero-stats{
+  display:flex;gap:0;margin-top:72px;border-top:1px solid var(--line);
+}
+.hero-stats div{
+  flex:1;padding:24px 28px 4px 0;
+}
+.hero-stats div+div{border-left:1px solid var(--line);padding-left:28px}
+.hero-stats b{font-family:var(--disp);font-weight:400;font-size:clamp(24px,3vw,38px);display:block;color:var(--cream)}
+.hero-stats b i{font-style:normal;color:var(--brass)}
+.hero-stats span{font-family:var(--mono);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--cream-dim)}
+
+/* ---------- секции общее ---------- */
+.sec{padding:110px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;margin-bottom:64px;flex-wrap:wrap}
+.kicker{font-family:var(--mono);font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--brass);display:block;margin-bottom:18px}
+h2{font-family:var(--disp);font-weight:400;font-size:clamp(30px,4vw,52px);line-height:1.1;max-width:20ch}
+.sec-note{max-width:340px;color:var(--cream-dim);font-size:14px;border-left:1px solid var(--brass-deep);padding-left:20px}
+
+/* ---------- продукция ---------- */
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:var(--line);border:1px solid var(--line)}
+.product{
+  background:var(--stone);padding:36px 28px 30px;position:relative;overflow:hidden;
+  transition:background .35s;min-height:420px;display:flex;flex-direction:column;
+}
+.product:hover{background:var(--stone-2)}
+.product .num{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--cream-dim)}
+.product .tex{
+  height:150px;border-radius:6px;margin:26px 0;position:relative;overflow:hidden;
+  box-shadow:inset 0 0 0 1px rgba(238,230,214,.08);
+}
+.tex::after{content:"";position:absolute;inset:0;opacity:.5;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='t'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='4'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23t)'/%3E%3C/svg%3E");
+}
+.tex-gabbro{background:linear-gradient(150deg,#23262c,#14161a 60%,#1d2026)}
+.tex-labrador{background:linear-gradient(150deg,#1d2531,#12151c 55%,#1a2230)}
+.tex-red{background:linear-gradient(150deg,#332220,#1c1414 60%,#2a1c1a)}
+.tex-grey{background:linear-gradient(150deg,#2b2d2f,#191a1c 60%,#242526)}
+.product h3{font-family:var(--disp);font-weight:400;font-size:24px;margin-bottom:12px}
+.product p{font-size:13.5px;color:var(--cream-dim);flex:1}
+.product .link{
+  margin-top:22px;font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--brass);display:inline-flex;align-items:center;gap:10px;
+}
+.product .link::after{content:"->";transition:transform .3s}
+.product:hover .link::after{transform:translateX(6px)}
+
+/* ---------- преимущества ---------- */
+.about{background:var(--stone)}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:start}
+.about-text p{color:var(--cream-dim);font-size:16px;margin-bottom:22px;max-width:56ch}
+.about-text p strong{color:var(--cream);font-weight:600}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--line);border:1px solid var(--line)}
+.fact{background:var(--ink);padding:28px 24px}
+.fact b{font-family:var(--disp);font-weight:400;font-size:30px;display:block;color:var(--brass);margin-bottom:8px}
+.fact span{font-size:12.5px;color:var(--cream-dim);line-height:1.5;display:block}
+
+/* ---------- объекты ---------- */
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.work{position:relative;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--stone);transition:transform .35s,border-color .35s}
+.work:hover{transform:translateY(-6px);border-color:rgba(201,164,92,.4)}
+.work .ph{height:220px;position:relative;overflow:hidden}
+.ph::before{content:"";position:absolute;inset:0;transition:transform .6s}
+.work:hover .ph::before{transform:scale(1.06)}
+.ph::after{content:"";position:absolute;inset:0;opacity:.45;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='t'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.55' numOctaves='4'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23t)'/%3E%3C/svg%3E");
+}
+.ph-1::before{background:linear-gradient(120deg,#2c3038 0%,#191c22 45%,#23272e 100%)}
+.ph-2::before{background:linear-gradient(120deg,#332d26 0%,#1d1a15 45%,#2a251e 100%)}
+.ph-3::before{background:linear-gradient(120deg,#22293a 0%,#141821 45%,#1e2531 100%)}
+.ph-4::before{background:linear-gradient(120deg,#30251f 0%,#1a1411 45%,#271e19 100%)}
+.ph-5::before{background:linear-gradient(120deg,#28312b 0%,#151a16 45%,#20281f 100%)}
+.ph-6::before{background:linear-gradient(120deg,#2e2e33 0%,#17181c 45%,#252529 100%)}
+.work .body{padding:22px 24px 24px}
+.work .body b{font-family:var(--disp);font-weight:400;font-size:17px;display:block;margin-bottom:6px}
+.work .body span{font-size:12.5px;color:var(--cream-dim)}
+.work .chip{
+  position:absolute;top:16px;left:16px;z-index:2;
+  font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;
+  background:rgba(16,18,20,.75);backdrop-filter:blur(6px);
+  border:1px solid var(--line);border-radius:100px;padding:7px 13px;color:var(--brass);
+}
+
+/* ---------- спецпредложения ---------- */
+.offers{background:linear-gradient(180deg,var(--stone) 0%,var(--ink) 100%)}
+.offer-band{
+  border:1px solid rgba(201,164,92,.35);border-radius:12px;
+  padding:56px;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center;
+  background:
+    radial-gradient(600px 300px at 90% 0%,rgba(201,164,92,.1),transparent 60%),
+    var(--stone-2);
+}
+.offer-band h2{margin-bottom:16px}
+.offer-band p{color:var(--cream-dim);margin-bottom:30px;max-width:46ch}
+.offer-price{text-align:right}
+.offer-price .old{font-family:var(--mono);font-size:14px;color:var(--cream-dim);text-decoration:line-through;letter-spacing:.1em}
+.offer-price .new{font-family:var(--disp);font-size:clamp(36px,4vw,56px);color:var(--brass);line-height:1.1}
+.offer-price .per{font-family:var(--mono);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--cream-dim)}
+
+/* ---------- контакты ---------- */
+.contacts-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px}
+.c-row{display:flex;gap:18px;padding:22px 0;border-bottom:1px solid var(--line);align-items:flex-start}
+.c-row:last-child{border-bottom:0}
+.c-ico{
+  flex:0 0 44px;height:44px;border:1px solid var(--line);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;color:var(--brass);
+  font-family:var(--mono);font-size:13px;
+}
+.c-row b{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--cream-dim);margin-bottom:5px}
+.c-row a,.c-row span.v{font-size:17px;color:var(--cream)}
+.c-row a:hover{color:var(--brass)}
+form.quote{
+  background:var(--stone);border:1px solid var(--line);border-radius:12px;padding:40px;
+}
+form.quote h3{font-family:var(--disp);font-weight:400;font-size:26px;margin-bottom:8px}
+form.quote .f-sub{font-size:13.5px;color:var(--cream-dim);margin-bottom:28px}
+.field{margin-bottom:18px}
+.field label{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--cream-dim);margin-bottom:9px}
+.field input,.field textarea{
+  width:100%;background:var(--ink);border:1px solid var(--line);border-radius:8px;
+  padding:15px 18px;color:var(--cream);font-family:var(--body);font-size:15px;
+  transition:border-color .25s;outline:none;resize:vertical;
+}
+.field input:focus,.field textarea:focus{border-color:var(--brass)}
+.form-note{font-size:11.5px;color:var(--cream-dim);margin-top:16px}
+.form-ok{display:none;text-align:center;padding:40px 0}
+.form-ok b{font-family:var(--disp);font-weight:400;font-size:24px;display:block;margin-bottom:10px;color:var(--brass)}
+.form-ok span{color:var(--cream-dim);font-size:14px}
+
+/* ---------- футер ---------- */
+footer{border-top:1px solid var(--line);padding:44px 0}
+.footer-in{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+footer small{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--cream-dim)}
+footer a.small{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--cream-dim)}
+footer a.small:hover{color:var(--brass)}
+
+/* ---------- анимация появления ---------- */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- адаптив ---------- */
+@media (max-width:1024px){
+  .products{grid-template-columns:1fr 1fr}
+  .about-grid,.contacts-grid,.offer-band{grid-template-columns:1fr;gap:48px}
+  .works{grid-template-columns:1fr 1fr}
+  .offer-price{text-align:left}
+  .slab-2{display:none}
+}
+@media (max-width:720px){
+  .wrap{padding:0 20px}
+  nav.desktop{display:none}
+  nav.mobile{display:flex}
+  .header-in{flex-wrap:wrap;height:auto;padding:14px 0 12px}
+  .header-phone{display:none}
+  .hero{padding:130px 0 44px;min-height:auto}
+  .slab-1{width:200px;height:300px;right:-60px;top:6%;opacity:.45}
+  .slab-3{display:none}
+  .hero-stats{flex-wrap:wrap}
+  .hero-stats div{flex:1 1 45%;padding:18px 16px 4px 0}
+  .hero-stats div+div{border-left:0}
+  .hero-stats div:nth-child(even){border-left:1px solid var(--line);padding-left:20px}
+  .sec{padding:72px 0}
+  .products,.works{grid-template-columns:1fr}
+  .product{min-height:0}
+  .offer-band{padding:32px 24px}
+  form.quote{padding:28px 22px}
+  h1{font-size:clamp(34px,10vw,46px)}
+}
+</style>
+</head>
+<body>
+
+<header id="header">
+  <div class="wrap">
+    <div class="header-in">
+      <a class="logo" href="#top">Гранит<em>Проф</em> <span>камень с 2009</span></a>
+      <nav class="desktop">
+        <a href="#products">Продукция</a>
+        <a href="#about">О компании</a>
+        <a href="#works">Объекты</a>
+        <a href="#offers">Акции</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="header-phone" href="tel:+74950000000">+7 495 000-00-00</a>
+      <nav class="mobile">
+        <a href="#products">Продукция</a>
+        <a href="#about">О компании</a>
+        <a href="#works">Объекты</a>
+        <a href="#offers">Акции</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-bg">
+    <div class="slab slab-1"></div>
+    <div class="slab slab-2"></div>
+    <div class="slab slab-3"></div>
+    <div class="hero-grid-lines"></div>
+  </div>
+  <div class="wrap">
+    <div class="tag"><i></i> В наличии на складе в Москве</div>
+    <h1>Натуральный <span class="brass">гранит</span> <span class="thin">оптом и в розницу</span></h1>
+    <p class="hero-sub">Плита, ступени, брусчатка и бордюры напрямую от крупнейшего дилера. Работаем по ГОСТ, отгружаем со склада в Москве, доставляем по всей России.</p>
+    <div class="hero-cta">
+      <a class="btn btn-brass" href="#contacts">Получить прайс</a>
+      <a class="btn btn-ghost" href="#products">Смотреть продукцию</a>
+    </div>
+    <div class="hero-stats">
+      <div class="reveal"><b>с 2009<i> г.</i></b><span>на рынке камня</span></div>
+      <div class="reveal"><b>12 000<i> м2</i></b><span>на складе в Москве</span></div>
+      <div class="reveal"><b>40<i>+</i></b><span>месторождений в прайсе</span></div>
+      <div class="reveal"><b>1-3<i> дня</i></b><span>отгрузка со склада</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ПРОДУКЦИЯ -->
+<section class="sec" id="products">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="kicker">01 / Продукция</span>
+        <h2>Изделия из гранита</h2>
+      </div>
+      <p class="sec-note">Полный цикл: от блока с месторождения до готового изделия с геометрией по ГОСТ.</p>
+    </div>
+    <div class="products">
+      <article class="product reveal">
+        <span class="num">/ 01</span>
+        <div class="tex tex-gabbro"></div>
+        <h3>Гранитная плита</h3>
+        <p>Мощение, облицовка цоколей и фасадов. Не боится мороза, солей и реагентов, не выцветает десятилетиями.</p>
+        <a class="link" href="#contacts">Запросить цену</a>
+      </article>
+      <article class="product reveal">
+        <span class="num">/ 02</span>
+        <div class="tex tex-labrador"></div>
+        <h3>Ступени</h3>
+        <p>Входные группы бизнес-центров, гостиниц и частных домов. Термообработанная нескользящая поверхность.</p>
+        <a class="link" href="#contacts">Запросить цену</a>
+      </article>
+      <article class="product reveal">
+        <span class="num">/ 03</span>
+        <div class="tex tex-red"></div>
+        <h3>Брусчатка</h3>
+        <p>Колотая и пиленая. Дорожки, террасы и площади, которые служат поколениями - проверено веками.</p>
+        <a class="link" href="#contacts">Запросить цену</a>
+      </article>
+      <article class="product reveal">
+        <span class="num">/ 04</span>
+        <div class="tex tex-grey"></div>
+        <h3>Бордюры</h3>
+        <p>Зонирование территорий, разделение проезжей части и пешеходных зон, отведение ливневых вод.</p>
+        <a class="link" href="#contacts">Запросить цену</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- О КОМПАНИИ -->
+<section class="sec about" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <span class="kicker">02 / О компании</span>
+        <h2 style="margin-bottom:28px">Поставщик природного камня</h2>
+        <p><strong>ГранитПроф</strong> - крупнейший дилер природного камня. С 2009 года обеспечиваем оптовые и розничные поставки готовых изделий по России и странам СНГ.</p>
+        <p>Держим склад готовой продукции в Москве, поэтому не ждём блоки с месторождения под ваш заказ: актуальные остатки и цены с НДС - по запросу, отгрузка за 1-3 дня.</p>
+        <p>Вся продукция производится по ГОСТ. Приезжайте в шоурум - покажем образцы вживую, поможем подобрать породу под задачу и бюджет.</p>
+      </div>
+      <div class="facts reveal">
+        <div class="fact"><b>ГОСТ</b><span>производство и геометрия изделий по стандарту</span></div>
+        <div class="fact"><b>Склад</b><span>актуальные остатки в Москве, цены с НДС</span></div>
+        <div class="fact"><b>Шоурум</b><span>образцы всех пород можно посмотреть вживую</span></div>
+        <div class="fact"><b>Доставка</b><span>по всей России, возможен самовывоз</span></div>
+        <div class="fact"><b>Опт + розница</b><span>от одной плиты до вагонных норм</span></div>
+        <div class="fact"><b>СНГ</b><span>отгружаем в страны ближнего зарубежья</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ОБЪЕКТЫ -->
+<section class="sec" id="works">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <span class="kicker">03 / Объекты</span>
+        <h2>Где лежит наш камень</h2>
+      </div>
+      <p class="sec-note">Коттеджные посёлки, храмы, городские улицы и частные резиденции.</p>
+    </div>
+    <div class="works">
+      <article class="work reveal">
+        <div class="ph ph-1"></div>
+        <span class="chip">Бордюр + брусчатка</span>
+        <div class="body"><b>КП «Никольские озёра»</b><span>Бордюр габбро, брусчатка лабрадорит</span></div>
+      </article>
+      <article class="work reveal">
+        <div class="ph ph-2"></div>
+        <span class="chip">Брусчатка</span>
+        <div class="body"><b>«Барвиха 21»</b><span>Брусчатка колотая габбро</span></div>
+      </article>
+      <article class="work reveal">
+        <div class="ph ph-3"></div>
+        <span class="chip">Мощение</span>
+        <div class="body"><b>Храм Воскресения Христова</b><span>Брусчатка колотая габбро</span></div>
+      </article>
+      <article class="work reveal">
+        <div class="ph ph-4"></div>
+        <span class="chip">Брусчатка</span>
+        <div class="body"><b>«Медисон Парк»</b><span>Брусчатка пиленая «Сильвер»</span></div>
+      </article>
+      <article class="work reveal">
+        <div class="ph ph-5"></div>
+        <span class="chip">Мощение</span>
+        <div class="body"><b>г. Суздаль</b><span>Брусчатка колотая габбро</span></div>
+      </article>
+      <article class="work reveal">
+        <div class="ph ph-6"></div>
+        <span class="chip">Плита</span>
+        <div class="body"><b>Калужское шоссе</b><span>Брусчатка колотая габбро</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- СПЕЦПРЕДЛОЖЕНИЕ -->
+<section class="sec offers" id="offers">
+  <div class="wrap">
+    <div class="offer-band reveal">
+      <div>
+        <span class="kicker">04 / Спецпредложение</span>
+        <h2>Брусчатка габбро колотая 100x100x50</h2>
+        <p>Складская программа декабря: партия колотой брусчатки со склада в Москве по специальной цене. Количество ограничено остатком.</p>
+        <a class="btn btn-brass" href="#contacts">Забронировать партию</a>
+      </div>
+      <div class="offer-price">
+        <div class="old">2 900 ₽/м2</div>
+        <div class="new">2 490 ₽</div>
+        <div class="per">за м2 с НДС</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ -->
+<section class="sec" id="contacts">
+  <div class="wrap">
+    <div class="contacts-grid">
+      <div class="reveal">
+        <span class="kicker">05 / Контакты</span>
+        <h2 style="margin-bottom:36px">Рассчитаем ваш объект за день</h2>
+        <div class="c-row">
+          <div class="c-ico">Т</div>
+          <div><b>Телефон</b><a href="tel:+74950000000">+7 495 000-00-00</a></div>
+        </div>
+        <div class="c-row">
+          <div class="c-ico">П</div>
+          <div><b>Почта</b><a href="mailto:sale@granitprof.ru">sale@granitprof.ru</a></div>
+        </div>
+        <div class="c-row">
+          <div class="c-ico">С</div>
+          <div><b>Склад и шоурум</b><span class="v">Москва, складской комплекс - адрес уточняйте у менеджера</span></div>
+        </div>
+        <div class="c-row">
+          <div class="c-ico">Ч</div>
+          <div><b>Часы работы</b><span class="v" id="open-hours">Пн-Пт 9:00-19:00, Сб 10:00-16:00</span></div>
+        </div>
+      </div>
+      <form class="quote reveal" id="quote-form">
+        <div id="form-body">
+          <h3>Запросить прайс и расчёт</h3>
+          <p class="f-sub">Ответим в течение рабочего дня: остатки, цены с НДС и сроки отгрузки.</p>
+          <div class="field">
+            <label for="f-name">Ваше имя</label>
+            <input id="f-name" type="text" placeholder="Как к вам обращаться" required>
+          </div>
+          <div class="field">
+            <label for="f-phone">Телефон</label>
+            <input id="f-phone" type="tel" placeholder="+7 ___ ___-__-__" required>
+          </div>
+          <div class="field">
+            <label for="f-msg">Что нужно</label>
+            <textarea id="f-msg" rows="3" placeholder="Например: брусчатка габбро, 120 м2, доставка в Тверь"></textarea>
+          </div>
+          <button class="btn btn-brass" type="submit" style="width:100%;justify-content:center">Отправить заявку</button>
+          <p class="form-note">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности.</p>
+        </div>
+        <div class="form-ok" id="form-ok">
+          <b>Заявка отправлена</b>
+          <span>Менеджер свяжется с вами в течение рабочего дня.</span>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-in">
+    <a class="logo" href="#top">Гранит<em>Проф</em></a>
+    <small>© 2026 ГранитПроф - натуральный гранит оптом и в розницу</small>
+    <a class="small" href="#">Политика конфиденциальности</a>
+  </div>
+</footer>
+
+<script>
+// шапка с blur после скролла
+const header=document.getElementById('header');
+const onScroll=()=>header.classList.toggle('scrolled',window.scrollY>24);
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+// появление блоков при скролле
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}
+}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+// живая строка статуса склада
+(function(){
+  const el=document.getElementById('open-hours');
+  const now=new Date(),d=now.getDay(),h=now.getHours();
+  let open=false;
+  if(d>=1&&d<=5)open=h>=9&&h<19;
+  if(d===6)open=h>=10&&h<16;
+  el.textContent=(open?'Сейчас открыто - ':'Сейчас закрыто - ')+'Пн-Пт 9:00-19:00, Сб 10:00-16:00';
+})();
+
+// отправка формы (демо)
+document.getElementById('quote-form').addEventListener('submit',e=>{
+  e.preventDefault();
+  document.getElementById('form-body').style.display='none';
+  document.getElementById('form-ok').style.display='block';
+});
+</script>
+</body>
+</html>
